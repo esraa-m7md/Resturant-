@@ -1,0 +1,2076 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    max-width: 1216px;
+    /* background-color: paleturquoise;*/
+}
+
+header {
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 18px 32px;
+
+        .logo {
+            width: 204px;
+            height: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 8px;
+            opacity: 1;
+
+            .icon {
+                width: 40px;
+                height: 40px;
+                opacity: 1;
+                border-radius: 12px;
+                background-color: rgba(255, 107, 53, 1);
+                padding: 8px;
+
+                img {
+                    width: 24px;
+                    height: 24px;
+                    opacity: 1;
+
+                }
+
+
+            }
+
+            p {
+                font-family: "Poppins", sans-serif;
+                font-weight: 700;
+                font-style: Bold;
+                font-size: 20px;
+                line-height: 28px;
+                letter-spacing: 0px;
+                vertical-align: middle;
+                color: rgba(34, 34, 34, 1);
+            }
+
+        }
+
+        nav {
+            width: 320.2699890136719px;
+            height: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 32px;
+            opacity: 1;
+
+            a {
+                font-family: "Poppins", sans-serif;
+                font-weight: 500;
+                font-style: Medium;
+                font-size: 16px;
+                line-height: 24px;
+                letter-spacing: 0px;
+                vertical-align: middle;
+                text-decoration: none;
+                color: rgba(107, 114, 128, 1);
+            }
+
+
+        }
+
+        button {
+            width: 151.77000427246094px;
+            height: 44px;
+            opacity: 1;
+            border-radius: 33554400px;
+            background-color: rgba(255, 107, 53, 1);
+            font-family: "Poppins", sans-serif;
+            font-weight: 600;
+            font-style: SemiBold;
+            font-size: 16px;
+            line-height: 24px;
+            letter-spacing: 0px;
+            vertical-align: middle;
+            color: rgba(255, 255, 255, 1);
+            border: none;
+
+        }
+
+    }
+}
+
+.background {
+    width: 100%;
+    height: auto;
+    background-image: url(./background.png);
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    padding-top: 74.3px;
+    padding-bottom: 74.29px;
+
+    .container {
+        width: 50%;
+        height: auto;
+        padding-top: 80px;
+        padding-bottom: 80px;
+        padding-left: 32px;
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+
+        .top {
+            width: 170px;
+            height: 32px;
+            opacity: 1;
+            padding-top: 6px;
+            padding-right: 16px;
+            padding-bottom: 6px;
+            padding-left: 16px;
+            border-radius: 33554400px;
+            background-color: rgba(255, 107, 53, 0.1);
+
+            p {
+                font-family: "Poppins", sans-serif;
+                font-weight: 700;
+                font-style: Bold;
+                font-size: 14px;
+                line-height: 20px;
+                letter-spacing: 0.35px;
+                vertical-align: middle;
+                text-transform: uppercase;
+                color: rgba(255, 107, 53, 1);
+
+            }
+
+        }
+
+        h1 {
+            font-family: "Poppins", sans-serif;
+            font-weight: 700;
+            font-style: Bold;
+            font-size: 72px;
+            line-height: 90px;
+            letter-spacing: 0px;
+            vertical-align: middle;
+            color: rgba(255, 255, 255, 1);
+
+        }
+
+        p {
+            font-family: "Poppins", sans-serif;
+            ;
+            font-weight: 400;
+            font-style: Regular;
+            font-size: 20px;
+            line-height: 32.5px;
+            letter-spacing: 0px;
+            vertical-align: middle;
+            color: rgba(229, 231, 235, 1);
+
+        }
+
+        .button {
+            width: 512px;
+            height: 78px;
+            display: flex;
+            gap: 16px;
+            opacity: 1;
+            padding-top: 16px;
+
+            .left {
+                width: 192px;
+                height: 60px;
+                display: flex;
+                gap: 8px;
+                opacity: 1;
+                justify-content: center;
+                align-items: center;
+                border-radius: 16px;
+                background-color: rgba(255, 107, 53, 1);
+                border: none;
+
+                .icon {
+                    width: 20px;
+                    height: 20px;
+                    opacity: 1;
+
+                    img {
+                        width: 16.66666603088379px;
+                        height: 15px;
+                        padding-top: 2.5px;
+                        padding-left: 1.67px;
+                        opacity: 1;
+                        border-width: 1.67px;
+
+                    }
+
+                }
+
+                p {
+                    font-family: "Poppins", sans-serif;
+                    ;
+                    font-weight: 600;
+                    font-style: SemiBold;
+                    font-size: 18px;
+                    line-height: 28px;
+                    letter-spacing: 0px;
+                    text-align: center;
+                    vertical-align: middle;
+                    color: rgba(255, 255, 255, 1);
+
+                }
+
+            }
+
+            .right {
+                width: 210.72999572753906px;
+                height: 62px;
+                display: flex;
+                gap: 8px;
+                justify-content: center;
+                align-items: center;
+                opacity: 1;
+                padding-top: 16px 32px;
+                border-radius: 16px;
+                border-width: 1px;
+                background-color: rgba(255, 255, 255, 0.1);
+                border: 1px solid rgba(255, 255, 255, 0.2);
+                backdrop-filter: blur(12px);
+
+                .icon {
+                    width: 20px;
+                    height: 20px;
+                    opacity: 1;
+
+                    img {
+                        width: 15px;
+                        height: 16.6666259765625px;
+                        padding-top: 1.67px;
+                        padding-left: 2.5px;
+                        opacity: 1;
+                        border-width: 1.67px;
+
+                    }
+
+                }
+
+                p {
+                    font-family: "Poppins", sans-serif;
+                    ;
+                    font-weight: 600;
+                    font-style: SemiBold;
+                    font-size: 18px;
+                    line-height: 28px;
+                    letter-spacing: 0px;
+                    text-align: center;
+                    vertical-align: middle;
+                    color: rgba(255, 255, 255, 1);
+
+                }
+
+
+
+            }
+
+        }
+
+        .bottom {
+            width: 512px;
+            height: 64px;
+            display: flex;
+            gap: 24px;
+            opacity: 1;
+            padding-top: 24px;
+
+
+
+            .images {
+                width: 96px;
+                height: 40px;
+                opacity: 1;
+                display: flex;
+                position: relative;
+               
+
+                #img1 {
+                    width: 40px;
+                    height: 40px;
+                    opacity: 1;
+                    border-radius:50%;
+                    border-width: 2px;
+                    position: absolute;
+                    left: 0;
+                    border: 2px solid rgba(34, 34, 34, 1);
+                    background-color: rgba(229, 231, 235, 1);
+                 
+                    
+                }
+
+                #img2{
+                     width: 40px;
+                    height: 40px;
+                    opacity: 1;
+                    border-radius:50%;
+                    border-width: 2px;
+                    position: absolute;
+                    left:28px;
+                    bottom: 0;
+                    border: 2px solid rgba(34, 34, 34, 1);
+                    background-color: rgba(229, 231, 235, 1);
+                   
+
+                }
+                 #img3{
+                    width: 40px;
+                    height: 40px;
+                    opacity: 1;
+                    border-radius:50%;
+                    border-width: 2px;
+                    position: absolute;
+                    left: 56px;
+                    border: 2px solid rgba(34, 34, 34, 1);
+                    background-color: rgba(229, 231, 235, 1);
+                   
+
+                }
+            
+            }
+
+
+            p {
+                font-family: "Poppins", sans-serif;
+                font-weight: 400;
+                font-style: Regular;
+                font-size: 16px;
+                letter-spacing: 0px;
+                vertical-align: middle;
+                color: rgba(229, 231, 235, 1);
+
+                span {
+                    font-family: "Poppins", sans-serif;
+                    font-weight: 700;
+                    font-style: Bold;
+                    font-size: 16px;
+                    line-height: 24px;
+                    letter-spacing: 0px;
+                    vertical-align: middle;
+                    color: rgba(255, 255, 255, 1);
+
+                }
+
+
+            }
+
+
+
+        }
+
+
+    }
+}
+
+.plate {
+    width: 100%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 128px;
+    padding-bottom: 128px;
+
+    .container {
+        display: flex;
+        gap: 80px;
+        align-items: center;
+        justify-content: center;
+
+        .x1 {
+            width: 568px;
+            height: 710px;
+            opacity: 1;
+            background-image: url(./plate.png);
+            background-size: cover;
+            border-radius: 32px;
+            position: relative;
+
+            .extra {
+                width: 238.63999938964844px;
+                height: 128px;
+                gap: 4px;
+                opacity: 1;
+                border-radius: 24px;
+                padding: 32px;
+                background-color: rgba(34, 34, 34, 1);
+                position: absolute;
+                right: -23.64px;
+                bottom: -24.41px;
+
+                h3 {
+                    font-family: "Poppins", sans-serif;
+                    ;
+                    font-weight: 700;
+                    font-style: Bold;
+                    font-size: 36px;
+                    line-height: 40px;
+                    letter-spacing: 0px;
+                    vertical-align: middle;
+                    color: rgba(255, 255, 255, 1);
+                }
+
+                p {
+                    font-family: "Poppins", sans-serif;
+                    font-weight: 400;
+                    font-style: Regular;
+                    font-size: 14px;
+                    line-height: 20px;
+                    letter-spacing: 1.4px;
+                    vertical-align: middle;
+                    text-transform: uppercase;
+                    color: rgba(107, 114, 128, 1);
+
+
+
+                }
+
+
+            }
+
+
+        }
+
+        .x2 {
+            width: 568px;
+            height: 489px;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+            opacity: 1;
+
+            h2 {
+                font-family: "Poppins", sans-serif;
+                ;
+                font-weight: 700;
+                font-style: Bold;
+                font-size: 48px;
+                line-height: 60px;
+                letter-spacing: 0px;
+                vertical-align: middle;
+                color: rgba(34, 34, 34, 1);
+
+            }
+
+            p {
+                font-family: "Poppins", sans-serif;
+                font-weight: 400;
+                font-style: Regular;
+                font-size: 18px;
+                line-height: 29.25px;
+                letter-spacing: 0px;
+                vertical-align: middle;
+                color: rgba(107, 114, 128, 1);
+
+            }
+
+            .down {
+                width: 568px;
+                height: 84px;
+                display: flex;
+                gap: 24px;
+                opacity: 1;
+                padding-top: 16px;
+
+                .left {
+                    width: 272px;
+                    height: 68px;
+                    display: flex;
+                    gap: 12px;
+                    opacity: 1;
+
+                    .icon {
+                        width: 40px;
+                        height: 40px;
+                        opacity: 1;
+                        border-radius: 8px;
+                        background-color: rgba(255, 107, 53, 0.1);
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+
+                        img {
+                            width: 24px;
+                            height: 24px;
+                            opacity: 1;
+
+                        }
+
+                    }
+
+                    .text {
+                        width: 152.72000122070312px;
+
+                        h4 {
+                            font-family: "Poppins", sans-serif;
+                            ;
+                            font-weight: 700;
+                            font-style: Bold;
+                            font-size: 16px;
+                            line-height: 24px;
+                            letter-spacing: 0px;
+                            vertical-align: middle;
+                            color: rgba(34, 34, 34, 1);
+
+
+                        }
+
+                        p {
+                            font-family: "Poppins", sans-serif;
+                            ;
+                            font-weight: 400;
+                            font-style: Regular;
+                            font-size: 14px;
+                            line-height: 20px;
+                            letter-spacing: 0px;
+                            vertical-align: middle;
+                            color: rgba(107, 114, 128, 1);
+
+                        }
+                    }
+
+                }
+
+                .right {
+                    width: 272px;
+                    height: 68px;
+                    display: flex;
+                    gap: 12px;
+                    opacity: 1;
+                    padding-bottom: 20px;
+
+                    .icon {
+                        width: 40px;
+                        height: 40px;
+                        opacity: 1;
+                        border-radius: 8px;
+                        background-color: rgba(255, 107, 53, 0.1);
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+
+                        .img {
+                            width: 24px;
+                            height: 24px;
+                            opacity: 1;
+
+                        }
+
+                    }
+
+                    .text {
+                        width: 212px;
+
+                        h4 {
+                            font-family: "Poppins", sans-serif;
+                            ;
+                            font-weight: 700;
+                            font-style: Bold;
+                            font-size: 16px;
+                            line-height: 24px;
+                            letter-spacing: 0px;
+                            vertical-align: middle;
+                            color: rgba(34, 34, 34, 1);
+
+
+                        }
+
+                        p {
+                            font-family: "Poppins", sans-serif;
+                            ;
+                            font-weight: 400;
+                            font-style: Regular;
+                            font-size: 14px;
+                            line-height: 20px;
+                            letter-spacing: 0px;
+                            vertical-align: middle;
+                            color: rgba(107, 114, 128, 1);
+
+
+                        }
+                    }
+
+                }
+
+            }
+
+        }
+
+
+    }
+
+}
+
+.food {
+    width: 100%;
+    height: auto;
+    padding-top: 128px;
+    padding-bottom: 128px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(248, 249, 250, 1);
+
+    .container {
+        display: flex;
+        flex-direction: column;
+        gap: 64px;
+        justify-content: center;
+        align-items: center;
+
+        .b1 {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+
+            h4 {
+                font-family: "Poppins", sans-serif;
+                font-weight: 700;
+                font-style: Bold;
+                font-size: 48px;
+                line-height: 48px;
+                letter-spacing: 0px;
+                text-align: center;
+                vertical-align: middle;
+                color: rgba(34, 34, 34, 1);
+
+            }
+
+            p {
+                font-family: "Poppins", sans-serif;
+                font-weight: 400;
+                font-style: Regular;
+                font-size: 18px;
+                line-height: 28px;
+                letter-spacing: 0px;
+                text-align: center;
+                vertical-align: middle;
+                color: rgba(107, 114, 128, 1);
+
+            }
+
+
+        }
+
+        .b2 {
+            display: flex;
+            gap: 24px;
+
+
+            .box1 {
+                width: 596px;
+                height: 596px;
+                opacity: 1;
+                border-radius: 32px;
+                background-image: url(./food1.png);
+                background-size: cover;
+
+
+            }
+
+            .box2 {
+                width: 596px;
+                height: 596px;
+                display: flex;
+                flex-direction: column;
+                gap: 24px;
+
+
+
+                .top {
+                    width: 596px;
+                    height: 286px;
+                    padding-bottom: 30px;
+                    opacity: 1;
+                    border-radius: 32px;
+
+                    img {
+                        width: 596px;
+                        height: 256px;
+                        opacity: 1;
+                        border-radius: 32px;
+
+                    }
+
+                }
+
+                .bottom {
+                    display: flex;
+                    gap: 24px;
+
+                    .x1 {
+                        background-image: url(./food3.jpg);
+                        background-size: cover;
+                        width: 286px;
+                        height: 256px;
+                        opacity: 1;
+                        border-radius: 32px;
+
+
+
+
+
+                    }
+
+                    .x2 {
+                        background-image: url(./food4.jpg);
+                        background-size: cover;
+                        width: 286px;
+                        height: 256px;
+                        opacity: 1;
+                        border-radius: 32px;
+                        padding-bottom: 30px;
+
+                    }
+                }
+
+            }
+
+        }
+
+    }
+
+}
+
+.guests {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 128px;
+    padding-bottom: 128px;
+
+    .container {
+        display: flex;
+        flex-direction: column;
+        gap: 64px;
+        padding: 0 32px;
+
+
+        .c1 {
+
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+            opacity: 1;
+            position: relative;
+
+            h2 {
+                font-family: "Poppins", sans-serif;
+                font-weight: 700;
+                font-style: Bold;
+                font-size: 48px;
+                line-height: 48px;
+                letter-spacing: 0px;
+                vertical-align: middle;
+                color: rgba(34, 34, 34, 1);
+
+
+            }
+
+            p {
+                font-family: "Poppins", sans-serif;
+                font-weight: 400;
+                font-style: Regular;
+                font-size: 18px;
+                line-height: 28px;
+                color: rgba(107, 114, 128, 1);
+
+
+            }
+
+            .icon {
+                width: 104px;
+                height: 48px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 8px;
+                opacity: 1;
+                position: absolute;
+                bottom: 0;
+                right: 0;
+
+                .icon1 {
+                    width: 48px;
+                    height: 48px;
+                    opacity: 1;
+                    border-radius: 33554400px;
+                    border-width: 1px;
+                    border: 1px solid rgba(229, 231, 235, 1);
+                    background-color: rgba(229, 231, 235, 1);
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+
+                    img {
+                        width: 24px;
+                        height: 24px;
+                        opacity: 1;
+
+                    }
+
+                }
+
+                .icon2 {
+                    width: 48px;
+                    height: 48px;
+                    opacity: 1;
+                    border-radius: 33554400px;
+                    border-width: 1px;
+                    border: 1px solid rgba(229, 231, 235, 1);
+                    background-color: rgba(229, 231, 235, 1);
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+
+                    img {
+                        width: 24px;
+                        height: 24px;
+                        opacity: 1;
+
+                    }
+
+                }
+
+            }
+
+
+        }
+
+        .c2 {
+
+
+            display: flex;
+            gap: 32px;
+            opacity: 1;
+
+            .left {
+                width: 384px;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                opacity: 1;
+                border-radius: 32px;
+                border-width: 1px;
+                padding: 32px;
+                background-color: rgba(248, 249, 250, 1);
+                border: 1px solid rgba(229, 231, 235, 1);
+
+                .stars {
+                    width: 318px;
+                    height: 20px;
+                    display: flex;
+                    gap: 4px;
+                    opacity: 1;
+
+                    img {
+                        width: 16.668195724487305px;
+                        height: 15.893390655517578px;
+                        padding-top: 1.67px;
+                        padding-left: 1.67px;
+                        opacity: 1;
+                        border-width: 1.67px;
+
+
+                    }
+
+
+                }
+
+                .p {
+                    height: 203px;
+                    padding-top: 24px;
+                    padding-bottom: 32px;
+
+                    p {
+                        font-family: "Poppins", sans-serif;
+                        font-weight: 400;
+                        font-style: Italic;
+                        font-size: 18px;
+                        line-height: 29.25px;
+                        letter-spacing: 0px;
+                        vertical-align: middle;
+                        color: rgba(34, 34, 34, 1);
+
+                    }
+
+                }
+
+                .y1 {
+                    width: 318px;
+                    height: 48px;
+                    display: flex;
+                    gap: 16px;
+                    opacity: 1;
+
+                    img {
+                        width: 48px;
+                        height: 48px;
+                        max-width: 318px;
+                        opacity: 1;
+                        border-radius: 33554400px;
+
+                    }
+
+                    .text {
+                        width: 116.80999755859375px;
+                        height: 44px;
+                        opacity: 1;
+
+                        h4 {
+                            font-family: "Poppins", sans-serif;
+                            font-weight: 700;
+                            font-style: Bold;
+                            font-size: 16px;
+                            line-height: 24px;
+                            letter-spacing: 0px;
+                            vertical-align: middle;
+                            color: rgba(34, 34, 34, 1);
+
+                        }
+
+                        p {
+                            font-family: "Poppins", sans-serif;
+                            font-weight: 400;
+                            font-style: Regular;
+                            font-size: 14px;
+                            line-height: 20px;
+                            letter-spacing: 0px;
+                            vertical-align: middle;
+                            color: rgba(107, 114, 128, 1);
+
+                        }
+
+                    }
+
+                }
+
+
+
+            }
+
+            .middle {
+                width: 384px;
+                height: 305px;
+                justify-content: space-between;
+                opacity: 1;
+                border-radius: 32px;
+                padding: 32px;
+                background: rgba(34, 34, 34, 1);
+
+                .stars {
+                    width: 318px;
+                    height: 20px;
+                    display: flex;
+                    gap: 4px;
+                    opacity: 1;
+
+                    img {
+                        width: 16.668195724487305px;
+                        height: 15.893390655517578px;
+                        padding-top: 1.67px;
+                        padding-left: 1.67px;
+                        opacity: 1;
+                        border-width: 1.67px;
+
+
+                    }
+
+
+                }
+
+                .p {
+                    height: 173px;
+                    padding-top: 24px;
+                    padding-bottom: 32px;
+
+                    p {
+                        font-family: "Poppins", sans-serif;
+                        font-weight: 400;
+                        font-style: Italic;
+                        font-size: 18px;
+                        line-height: 29.25px;
+                        letter-spacing: 0px;
+                        vertical-align: middle;
+                        color: rgba(248, 250, 252, 1);
+
+                    }
+
+                }
+
+                .y1 {
+                    width: 320px;
+                    height: 48px;
+                    display: flex;
+                    gap: 16px;
+                    opacity: 1;
+
+                    img {
+                        width: 48px;
+                        height: 48px;
+                        max-width: 318px;
+                        opacity: 1;
+                        border-radius: 33554400px;
+
+                    }
+
+                    .text {
+                        width: 122.11px;
+                        opacity: 1;
+
+                        h4 {
+                            font-family: "Poppins", sans-serif;
+                            font-weight: 700;
+                            font-style: Bold;
+                            font-size: 16px;
+                            line-height: 24px;
+                            letter-spacing: 0px;
+                            vertical-align: middle;
+                            color: rgba(255, 255, 255, 1);
+
+                        }
+
+                        p {
+                            font-family: "Poppins", sans-serif;
+                            font-weight: 400;
+                            font-style: Regular;
+                            font-size: 14px;
+                            line-height: 20px;
+                            letter-spacing: 0px;
+                            vertical-align: middle;
+                            color: rgba(107, 114, 128, 1);
+
+                        }
+                    }
+                }
+
+
+
+            }
+
+            .right {
+                width: 384px;
+                height: 305px;
+                justify-content: space-between;
+                opacity: 1;
+                border-radius: 32px;
+                padding: 32px;
+                background: rgba(248, 249, 250, 1);
+                border: 1px solid rgba(229, 231, 235, 1);
+
+                .stars {
+                    width: 318px;
+                    height: 20px;
+                    display: flex;
+                    gap: 4px;
+                    opacity: 1;
+
+                    img {
+                        width: 16.668195724487305px;
+                        height: 15.893390655517578px;
+                        padding-top: 1.67px;
+                        padding-left: 1.67px;
+                        opacity: 1;
+                        border-width: 1.67px;
+
+
+                    }
+
+
+                }
+
+                .p {
+                    height: 173px;
+                    padding-top: 24px;
+                    padding-bottom: 32px;
+
+                    p {
+                        font-family: "Poppins", sans-serif;
+                        font-weight: 400;
+                        font-style: Italic;
+                        font-size: 18px;
+                        line-height: 29.25px;
+                        letter-spacing: 0px;
+                        vertical-align: middle;
+                        color: rgba(34, 34, 34, 1);
+
+                    }
+
+                }
+
+                .y1 {
+                    width: 320px;
+                    height: 48px;
+                    display: flex;
+                    gap: 16px;
+                    opacity: 1;
+
+                    img {
+                        width: 48px;
+                        height: 48px;
+                        max-width: 318px;
+                        opacity: 1;
+                        border-radius: 33554400px;
+
+                    }
+
+                    .text {
+                        width: 122.11px;
+                        opacity: 1;
+
+                        h4 {
+                            font-family: "Poppins", sans-serif;
+                            font-weight: 700;
+                            font-style: Bold;
+                            font-size: 16px;
+                            line-height: 24px;
+                            letter-spacing: 0px;
+                            vertical-align: middle;
+                            color: rgba(34, 34, 34, 1);
+
+                        }
+
+                        p {
+                            font-family: "Poppins", sans-serif;
+                            font-weight: 400;
+                            font-style: Regular;
+                            font-size: 14px;
+                            line-height: 20px;
+                            letter-spacing: 0px;
+                            vertical-align: middle;
+                            color: rgba(107, 114, 128, 1);
+
+                        }
+                    }
+                }
+
+
+            }
+
+
+        }
+
+    }
+
+}
+
+.data {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 128px;
+    padding-bottom: 128px;
+    background: rgba(248, 249, 250, 1);
+
+    .container {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 96px;
+
+        .info {
+            width: 560px;
+            height: 360px;
+            display: flex;
+            flex-direction: column;
+            gap: 32px;
+            opacity: 1;
+
+            h3 {
+                font-family: "Poppins", sans-serif;
+                font-weight: 700;
+                font-style: Bold;
+                font-size: 48px;
+                line-height: 48px;
+                letter-spacing: 0px;
+                vertical-align: middle;
+                color: rgba(34, 34, 34, 1);
+
+            }
+
+            p {
+                font-family: "Poppins", sans-serif;
+                font-weight: 400;
+                font-style: Regular;
+                font-size: 18px;
+                line-height: 28px;
+                letter-spacing: 0px;
+                vertical-align: middle;
+                color: rgba(107, 114, 128, 1);
+
+            }
+
+            .contact {
+                width: 560px;
+                height: 144px;
+                display: flex;
+                flex-direction: column;
+                gap: 32px;
+                opacity: 1;
+                padding-top: 16px;
+                background: rgba(248, 249, 250, 1);
+
+
+
+
+                .call {
+                    width: 560px;
+                    height: 144px;
+                    display: flex;
+                    gap: 16px;
+                    opacity: 1;
+                    padding-top: 16px;
+
+                    .icon {
+                        width: 48px;
+                        height: 48px;
+                        opacity: 1;
+                        border-radius: 16px;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        background-color: rgba(255, 255, 255, 1);
+
+                        img {
+                            width: 24px;
+                            height: 24px;
+                            opacity: 1;
+
+                        }
+
+                    }
+
+                    .text {
+                        width: 164px;
+                        height: 48px;
+                        opacity: 1;
+
+                        p {
+                            font-family: "Poppins", sans-serif;
+                            font-weight: 500;
+                            font-style: Medium;
+                            font-size: 14px;
+                            line-height: 20px;
+                            letter-spacing: 0px;
+                            vertical-align: middle;
+                            color: rgba(107, 114, 128, 1);
+
+                        }
+
+                        h5 {
+                            font-family: "Poppins", sans-serif;
+                            font-weight: 700;
+                            font-style: Bold;
+                            font-size: 18px;
+                            line-height: 28px;
+                            letter-spacing: 0px;
+                            vertical-align: middle;
+                            color: rgba(34, 34, 34, 1);
+
+                        }
+
+                    }
+
+
+                }
+
+                .visit {
+                    width: 560px;
+                    height: 48px;
+                    display: flex;
+                    gap: 16px;
+                    opacity: 1;
+
+
+                    .icon {
+                        width: 48px;
+                        height: 48px;
+                        opacity: 1;
+                        border-radius: 16px;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        background: rgba(255, 255, 255, 1);
+
+
+                        img {
+                            width: 24px;
+                            height: 24px;
+                            opacity: 1;
+
+                        }
+
+                    }
+
+                    .text {
+                        width: 276px;
+                        height: 48px;
+                        opacity: 1;
+
+                        p {
+                            font-family: "Poppins", sans-serif;
+                            font-weight: 500;
+                            font-style: Medium;
+                            font-size: 14px;
+                            line-height: 20px;
+                            letter-spacing: 0px;
+                            vertical-align: middle;
+                            color: rgba(107, 114, 128, 1);
+
+                        }
+
+                        h4 {
+                            font-family: "Poppins", sans-serif;
+                            font-weight: 700;
+                            font-style: Bold;
+                            font-size: 18px;
+                            line-height: 28px;
+                            letter-spacing: 0px;
+                            vertical-align: middle;
+                            color: rgba(34, 34, 34, 1);
+
+                        }
+
+                    }
+
+
+                }
+
+            }
+
+        }
+
+        form {
+            width: 560px;
+            height: 540px;
+            opacity: 1;
+            border-radius: 40px;
+            border-width: 1px;
+            padding: 48px;
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+            background-color: rgb(255, 255, 255, 1);
+            box-shadow: 0px 25px 50px -12px rgba(34, 34, 34, 0.05);
+
+
+
+            .part1 {
+                width: 462px;
+                height: 82px;
+                display: flex;
+                gap: 24px;
+                opacity: 1;
+
+                .fullname {
+                    width: 219px;
+                    height: 82px;
+                    opacity: 1;
+
+
+
+
+                    label {
+                        font-family: "Poppins", sans-serif;
+                        font-weight: 600;
+                        font-style: SemiBold;
+                        font-size: 14px;
+                        line-height: 20px;
+                        letter-spacing: 0px;
+                        vertical-align: middle;
+                        color: rgba(34, 34, 34, 1);
+
+                    }
+
+                    input {
+                        width: 219px;
+                        height: 59px;
+                        top: 24px;
+                        opacity: 1;
+                        padding-top: 15px;
+                        padding-right: 20px;
+                        padding-bottom: 16px;
+                        padding-left: 20px;
+                        border-radius: 16px;
+                        border-width: 1px;
+                        background-color: rgba(229, 231, 235, 1);
+                        border: 1px solid rgba(229, 231, 235, 1);
+
+                        &::placeholder {
+                            font-family: "Poppins", sans-serif;
+                            font-weight: 400;
+                            font-style: Regular;
+                            font-size: 16px;
+                            line-height: 24px;
+                            letter-spacing: 0px;
+                            vertical-align: middle;
+                            color: rgba(107, 114, 128, 0.5);
+
+                        }
+
+
+                    }
+                }
+
+                .email {
+                    width: 219px;
+                    height: 82px;
+                    opacity: 1;
+
+
+
+
+                    label {
+                        font-family: "Poppins", sans-serif;
+                        font-weight: 600;
+                        font-style: SemiBold;
+                        font-size: 14px;
+                        line-height: 20px;
+                        letter-spacing: 0px;
+                        vertical-align: middle;
+                        color: rgba(34, 34, 34, 1);
+
+                    }
+
+                    input {
+                        width: 219px;
+                        height: 59px;
+                        top: 24px;
+                        opacity: 1;
+                        padding-top: 15px;
+                        padding-right: 20px;
+                        padding-bottom: 16px;
+                        padding-left: 20px;
+                        border-radius: 16px;
+                        border-width: 1px;
+                        background-color: rgba(229, 231, 235, 1);
+                        border: 1px solid rgba(229, 231, 235, 1);
+
+                        &::placeholder {
+                            font-family: "Poppins", sans-serif;
+                            font-weight: 400;
+                            font-style: Regular;
+                            font-size: 16px;
+                            line-height: 24px;
+                            letter-spacing: 0px;
+                            vertical-align: middle;
+                            color: rgba(107, 114, 128, 0.5);
+
+                        }
+
+
+                    }
+                }
+
+            }
+
+            .part2 {
+                width: 462px;
+                height: 83px;
+                display: flex;
+                gap: 24px;
+                opacity: 1;
+
+                .date {
+                    width: 138px;
+                    height: 83px;
+                    opacity: 1;
+
+
+
+                    label {
+                        font-family: "Poppins", sans-serif;
+                        font-weight: 600;
+                        font-style: SemiBold;
+                        font-size: 14px;
+                        line-height: 20px;
+                        letter-spacing: 0px;
+                        vertical-align: middle;
+                        color: rgba(34, 34, 34, 1);
+
+                    }
+
+                    input {
+                        width: 138px;
+                        height: 58px;
+                        top: 24px;
+                        opacity: 1;
+                        padding: 16px 20px;
+                        border-radius: 16px;
+                        border-width: 1px;
+                        border: 1px solid rgba(229, 231, 235, 1);
+                        background-color: rgba(229, 231, 235, 1);
+
+                        &::placeholder {
+
+                            font-family: "Poppins", sans-serif;
+                            font-weight: 400;
+                            font-style: Regular;
+                            font-size: 16px;
+                            line-height: 24px;
+                            letter-spacing: 0px;
+                            vertical-align: middle;
+                            color: rgba(107, 114, 128, 0.5);
+
+                        }
+
+                    }
+
+
+                }
+
+                .time {
+                    width: 138px;
+                    height: 83px;
+                    opacity: 1;
+
+                    label {
+                        font-family: "Poppins", sans-serif;
+                        font-weight: 600;
+                        font-style: SemiBold;
+                        font-size: 14px;
+                        line-height: 20px;
+                        letter-spacing: 0px;
+                        vertical-align: middle;
+                        color: rgba(34, 34, 34, 1);
+
+                    }
+
+                    input {
+                        width: 138px;
+                        height: 58px;
+                        top: 24px;
+                        opacity: 1;
+                        padding: 16px 20px;
+                        border-radius: 16px;
+                        border-width: 1px;
+                        border: 1px solid rgba(229, 231, 235, 1);
+                        background-color: rgba(229, 231, 235, 1);
+
+                    }
+
+
+
+                }
+
+                .guest {
+                    width: 138px;
+                    height: 83px;
+                    opacity: 1;
+                    background-color: (229, 231, 235, 1);
+
+                    label {
+                        font-family: "Poppins", sans-serif;
+                        font-weight: 600;
+                        font-style: SemiBold;
+                        font-size: 14px;
+                        line-height: 20px;
+                        letter-spacing: 0px;
+                        vertical-align: middle;
+                        color: rgba(34, 34, 34, 1);
+
+                    }
+
+                    input {
+                        width: 138px;
+                        height: 58px;
+                        top: 24px;
+                        opacity: 1;
+                        padding: 16px 20px;
+                        border-radius: 16px;
+                        border-width: 1px;
+                        border: 1px solid rgba(229, 231, 235, 1);
+                        background-color: rgba(229, 231, 235, 1);
+
+                    }
+
+                }
+
+            }
+
+            .part3 {
+                width: 462px;
+                height: 137px;
+                opacity: 1;
+                display: flex;
+                flex-direction: column;
+
+                label {
+                        font-family: "Poppins", sans-serif;
+                        font-weight: 600;
+                        font-style: SemiBold;
+                        font-size: 14px;
+                        line-height: 20px;
+                        letter-spacing: 0px;
+                        vertical-align: middle;
+                        color: rgba(34, 34, 34, 1);
+
+                    }
+
+                textarea {
+                    width: 462px;
+                    height: 106px;
+                    top: 24px;
+                    opacity: 1;
+                    padding-top: 16px;
+                    padding-right: 20px;
+                    padding-bottom: 64px;
+                    padding-left: 20px;
+                    border-radius: 16px;
+                    border-width: 1px;
+                    background-color: rgba(229, 231, 235, 1);
+                    border: 1px solid rgba(229, 231, 235, 1);
+
+                    &::placeholder {
+                        font-family: "Poppins", sans-serif;
+                        font-weight: 400;
+                        font-style: Regular;
+                        font-size: 16px;
+                        line-height: 24px;
+                        letter-spacing: 0px;
+                        vertical-align: middle;
+                        color: rgba(107, 114, 128, 0.5);
+
+                    }
+
+
+                }
+
+            }
+
+            button {
+                width: 462px;
+                height: 68px;
+                opacity: 1;
+                border-radius: 16px;
+                background-color: rgba(255, 107, 53, 1);
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                font-family: "Poppins", sans-serif;
+                font-weight: 700;
+                font-style: Bold;
+                font-size: 18px;
+                line-height: 28px;
+                letter-spacing: 0px;
+                text-align: center;
+                vertical-align: middle;
+                color: rgba(255, 255, 255, 1);
+                border: none;
+                box-shadow: 0px 8px 10px -6px rgba(255, 107, 53, 0.2);
+                box-shadow: 0px 20px 25px -5px rgba(255, 107, 53, 0.2);
+
+
+            }
+
+
+        }
+    }
+}
+
+footer {
+    width: 100%;
+    background-color: rgba(34, 34, 34, 1);
+    padding-top: 80px;
+    padding-bottom: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    .container {
+
+        padding: 0 32px;
+        display: flex;
+        flex-direction: column;
+        gap: 80px;
+
+        .r1 {
+            width: 1216px;
+            height: 222px;
+            display: flex;
+            gap: 32px;
+            opacity: 1;
+
+            .bistro {
+                width: 280px;
+                height: 222px;
+                display: flex;
+                flex-direction: column;
+                gap: 32px;
+                opacity: 1;
+
+                .top {
+                    width: 280px;
+                    height: 40px;
+                    display: flex;
+
+                    align-items: center;
+                    gap: 8px;
+                    opacity: 1;
+
+                    .icon {
+                        width: 40px;
+                        height: 40px;
+                        opacity: 1;
+                        border-radius: 12px;
+                        background-color: rgba(255, 107, 53, 1);
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+
+
+                    }
+
+                    p {
+                        font-family: "Poppins", sans-serif;
+                        font-weight: 700;
+                        font-style: Bold;
+                        font-size: 20px;
+                        line-height: 28px;
+                        letter-spacing: 0px;
+                        vertical-align: middle;
+                        color: rgba(255, 255, 255, 1);
+
+                    }
+
+
+                }
+
+                p {
+                    font-family: "Poppins", sans-serif;
+                    font-weight: 400;
+                    font-style: Regular;
+                    font-size: 16px;
+                    line-height: 26px;
+                    letter-spacing: 0px;
+                    vertical-align: middle;
+                    color: rgba(107, 114, 128, 1);
+
+                }
+
+                .bottom {
+                    width: 280px;
+                    height: 40px;
+                    display: flex;
+                    gap: 16px;
+                    opacity: 1;
+
+                    .img {
+                        width: 40px;
+                        height: 40px;
+                        opacity: 1;
+                        border-radius: 33554400px;
+                        background-color: rgba(255, 255, 255, 0.05);
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+
+
+                    }
+
+                }
+
+            }
+
+            .links {
+                width: 280px;
+                height: 222px;
+                display: flex;
+                flex-direction: column;
+                gap: 32px;
+                opacity: 1;
+
+                p {
+                    font-family: "Poppins", sans-serif;
+                    font-weight: 700;
+                    font-style: Bold;
+                    font-size: 18px;
+                    line-height: 28px;
+                    letter-spacing: 0px;
+                    vertical-align: middle;
+                    color: rgba(255, 255, 255, 1);
+
+                }
+
+                .a {
+                    width: 280px;
+                    height: 144px;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 16px;
+                    opacity: 1;
+
+                    a {
+                        font-family: "Poppins", sans-serif;
+                        font-family: Poppins;
+                        font-weight: 400px;
+                        font-style: Regular;
+                        font-size: 16px;
+                        line-height: 24px;
+                        letter-spacing: 0px;
+                        vertical-align: middle;
+                        color: rgba(107, 114, 128, 1);
+                        text-decoration: none;
+
+                    }
+
+
+                }
+
+            }
+
+            .openninghours {
+                width: 280px;
+                height: 222px;
+                display: flex;
+                flex-direction: column;
+                padding-bottom: 85px;
+                gap: 32px;
+                opacity: 1;
+
+                p {
+                    width: 280px;
+                    font-family: "Poppins", sans-serif;
+                    font-weight: 700;
+                    font-style: Bold;
+                    font-size: 18px;
+                    line-height: 28px;
+                    letter-spacing: 0px;
+                    vertical-align: middle;
+                    color: rgba(255, 255, 255, 1);
+                }
+
+                .hours {
+                    width: 280px;
+                    height: 104px;
+                    display: flex;
+                    flex-direction: column;
+                    gap: 16px;
+                    opacity: 1;
+
+                    .top {
+                        width: 280px;
+                        height: 24px;
+                        display: flex;
+                        justify-content: space-between;
+                        opacity: 1;
+
+                        p {
+                            font-family: "Poppins", sans-serif;
+                            font-weight: 400;
+                            font-style: Regular;
+                            font-size: 16px;
+                            line-height: 24px;
+                            letter-spacing: 0px;
+                            vertical-align: middle;
+                            color: rgba(107, 114, 128, 1);
+
+                        }
+
+
+                    }
+
+                    .middle {
+                        width: 280px;
+                        height: 24px;
+                        display: flex;
+                        justify-content: space-between;
+                        opacity: 1;
+
+                        p {
+                            font-family: "Poppins", sans-serif;
+                            font-weight: 400;
+                            font-style: Regular;
+                            font-size: 16px;
+                            line-height: 24px;
+                            letter-spacing: 0px;
+                            vertical-align: middle;
+                            color: rgba(107, 114, 128, 1);
+
+                        }
+
+                    }
+
+                    .down {
+                        width: 280px;
+                        height: 24px;
+                        display: flex;
+                        justify-content: space-between;
+                        opacity: 1;
+
+                        p {
+                            font-family: "Poppins", sans-serif;
+                            font-weight: 400;
+                            font-style: Regular;
+                            font-size: 16px;
+                            line-height: 24px;
+                            letter-spacing: 0px;
+                            vertical-align: middle;
+                            color: rgba(107, 114, 128, 1);
+
+                        }
+                    }
+                }
+
+            }
+
+            .newsletter {
+
+                width: 280px;
+                height: 222px;
+                display: flex;
+                flex-direction: column;
+                gap: 32px;
+                opacity: 1;
+
+                p {
+                    font-family: "Poppins", sans-serif;
+                    font-weight: 700;
+                    font-style: Bold;
+                    font-size: 18px;
+                    line-height: 28px;
+                    letter-spacing: 0px;
+                    vertical-align: middle;
+                    color: rgba(255, 255, 255, 1);
+
+
+                }
+
+                h5 {
+                    font-family: "Poppins", sans-serif;
+                    font-weight: 400;
+                    font-style: Regular;
+                    font-size: 16px;
+                    line-height: 24px;
+                    letter-spacing: 0px;
+                    vertical-align: middle;
+                    color: rgba(107, 114, 128, 1);
+
+                }
+
+                .email {
+                    width: 280px;
+                    height: 50px;
+                    opacity: 1;
+                    display: flex;
+                    gap: 26px;
+                    align-items: center;
+
+                    .left {
+                        input {
+                            width: 200px;
+                            height: 34px;
+                            top: 8.16px;
+                            opacity: 1;
+                            border: none;
+                            background: rgba(255, 255, 255, 0.05);
+                            border: 1px solid rgba(255, 255, 255, 0.1);
+                            border-radius: 12px;
+
+                            &::placeholder {
+                                font-family: "Poppins", sans-serif;
+                                font-weight: 400;
+                                font-style: Regular;
+                                font-size: 16px;
+                                line-height: 100%;
+                                letter-spacing: 0px;
+                                vertical-align: middle;
+                                color: rgba(255, 255, 255, 0.5);
+                                text-align: center;
+
+                            }
+
+
+
+                        }
+
+
+                    }
+
+                    .right {
+
+                        width: 44px;
+                        height: 50px;
+                        opacity: 1;
+                        display: flex;
+                        justify-content: center;
+                        align-items: center;
+                        border-radius: 12px;
+                        background-color: rgba(255, 107, 53, 1);
+
+
+
+                    }
+
+
+                }
+
+
+
+            }
+        }
+
+        .r2 {
+            width: 1216px;
+            height: 53px;
+            display: flex;
+            justify-content: space-between;
+            opacity: 1;
+            padding-top: 32px;
+            border-top-width: 1px;
+
+            p {
+                font-family: "Poppins", sans-serif;
+                font-weight: 400;
+                font-style: Regular;
+                font-size: 14px;
+                line-height: 20px;
+                letter-spacing: 0px;
+                vertical-align: middle;
+                color: rgba(107, 114, 128, 1);
+
+            }
+
+            .text {
+                width: 241.38999938964844px;
+                height: 20px;
+                display: flex;
+                gap: 32px;
+                opacity: 1;
+
+                p {
+                    font-family: "Poppins", sans-serif;
+                    font-weight: 400;
+                    font-style: Regular;
+                    font-size: 14px;
+                    line-height: 20px;
+                    letter-spacing: 0px;
+                    vertical-align: middle;
+                    color: rgba(107, 114, 128, 1)
+                }
+
+            }
+
+        }
+    }
+}
